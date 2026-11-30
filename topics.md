@@ -217,7 +217,6 @@
 - [software](#software)
 - [sql](#sql)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [svelte](#svelte)
 - [swift](#swift)
@@ -2150,11 +2149,6 @@
 ## stable-diffusion 
 
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI
-
-## static-site-generator 
-
-- [qrac/minista](https://github.com/qrac/minista) - Static site generator with 100% static export from React and Vite.
-- [vercel/next.js](https://github.com/vercel/next.js) - The React Framework
 
 ## statistics 
 
