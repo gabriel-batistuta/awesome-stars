@@ -1506,6 +1506,8 @@
 
 ## others 
 
+- [dracula/gedit](https://github.com/dracula/gedit) - 🧛🏻‍♂️ Dark theme for Gedit
+- [pcbrom/gedit-markdown-preview](https://github.com/pcbrom/gedit-markdown-preview) - Live full-view Markdown preview plugin for gedit 46, with offline math (MathML) and Mermaid diagrams
 - [arantes-gabs/fora-de-cena](https://github.com/arantes-gabs/fora-de-cena) - Saídas criativas para chamadas de vídeo no Windows, com processamento local. Instalador e executável único.
 - [Afonso017/ontologia_alergenicos](https://github.com/Afonso017/ontologia_alergenicos) - Repositório com finalidade de abrigar documentação, modelagem e construção de uma ontologia de referência para descrever alergênicos alimentares.
 - [armadasvc/armada](https://github.com/armadasvc/armada) - Kubernetes-native framework for bot and scraper orchestration
