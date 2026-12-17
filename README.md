@@ -377,6 +377,7 @@
 
 ## Others 
 
+- [dracula/gedit](https://github.com/dracula/gedit) - 🧛🏻‍♂️ Dark theme for Gedit
 - [Afonso017/ontologia_alergenicos](https://github.com/Afonso017/ontologia_alergenicos) - Repositório com finalidade de abrigar documentação, modelagem e construção de uma ontologia de referência para descrever alergênicos alimentares.
 - [jie65535/awesome-balatro](https://github.com/jie65535/awesome-balatro) - A list of Balatro Mods and Tools
 - [avtzis/awesome-linux-ricing](https://github.com/avtzis/awesome-linux-ricing) - 🎨 Curated list of awesome themes, tools and apps for customizing the Linux environment.
@@ -463,6 +464,7 @@
 
 ## Python 
 
+- [pcbrom/gedit-markdown-preview](https://github.com/pcbrom/gedit-markdown-preview) - Live full-view Markdown preview plugin for gedit 46, with offline math (MathML) and Mermaid diagrams
 - [arantes-gabs/fora-de-cena](https://github.com/arantes-gabs/fora-de-cena) - Saídas criativas para chamadas de vídeo no Windows, com processamento local. Instalador e executável único.
 - [armadasvc/armada](https://github.com/armadasvc/armada) - Kubernetes-native framework for bot and scraper orchestration
 - [anderson-ntlabs/cidadao.ai-backend](https://github.com/anderson-ntlabs/cidadao.ai-backend) - Sistema multi-agente de IA que transforma dados brutos do Portal da Transparência em investigações inteligentes, democratizando o acesso à informação pública através de processamento de linguagem natu
