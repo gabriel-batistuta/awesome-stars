@@ -1509,6 +1509,7 @@
 
 ## others 
 
+- [YuujiPlay/Projeto-Infinity](https://github.com/YuujiPlay/Projeto-Infinity) - Site do YuujiPlay para fãs de jogos + Projeto de tradução e Texturas para PSP.
 - [henferuz/estudo-concursos](https://github.com/henferuz/estudo-concursos) - Site local para estudar para concursos: caderno de questões, simulados, flashcards, refazer erros, resumos e lei seca.
 - [dracula/gedit](https://github.com/dracula/gedit) - 🧛🏻‍♂️ Dark theme for Gedit
 - [pcbrom/gedit-markdown-preview](https://github.com/pcbrom/gedit-markdown-preview) - Live full-view Markdown preview plugin for gedit 46, with offline math (MathML) and Mermaid diagrams
