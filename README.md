@@ -255,6 +255,7 @@
 
 ## JavaScript 
 
+- [YuujiPlay/Projeto-Infinity](https://github.com/YuujiPlay/Projeto-Infinity) - Site do YuujiPlay para fãs de jogos + Projeto de tradução e Texturas para PSP.
 - [henferuz/estudo-concursos](https://github.com/henferuz/estudo-concursos) - Site local para estudar para concursos: caderno de questões, simulados, flashcards, refazer erros, resumos e lei seca.
 - [manga-download/hakuneko](https://github.com/manga-download/hakuneko) - Manga & Anime Downloader for Linux, Windows & MacOS
 - [overleaf/overleaf](https://github.com/overleaf/overleaf) - A web-based collaborative LaTeX editor
