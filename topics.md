@@ -523,6 +523,7 @@
 
 ## chrome-extension 
 
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.
 - [hoothin/UserScripts](https://github.com/hoothin/UserScripts) - Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集
 - [refined-github/refined-github](https://github.com/refined-github/refined-github) - :octocat: Browser extension that simplifies the GitHub interface and adds useful features
 - [SteamDatabase/BrowserExtension](https://github.com/SteamDatabase/BrowserExtension) - 💻 SteamDB's extension for Steam websites
@@ -1462,6 +1463,7 @@
 
 ## open-source 
 
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.
 - [danitsdev/Lost_Edition](https://github.com/danitsdev/Lost_Edition) - Lost Edition is a fan-made Balatro expansion with 70+ Jokers, new Blinds, Decks, Stakes, challenges, themes, and original music (Steamodded + Lovely).
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - The agent engineering platform.
 - [electerm/electerm](https://github.com/electerm/electerm) - Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)
@@ -2028,6 +2030,7 @@
 
 ## react 
 
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.
 - [daquino94/linux-path](https://github.com/daquino94/linux-path) - An interactive learning platform that has helped thousands of people take their first steps into the world of Linux.
 - [videojs/video.js](https://github.com/videojs/video.js) - Video.js v10 - open source media player framework for HTML and React.
 - [Cosmicoppai/LiSA](https://github.com/Cosmicoppai/LiSA) - LiSA (Native App to stream/read and download Anime & Manga ❤️ )
@@ -2244,6 +2247,7 @@
 
 ## typescript 
 
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - The agent engineering platform.
 - [artiefellype/gonin](https://github.com/artiefellype/gonin) - Gonin é um projeto de uma comunidade online de código aberto inspirada em diversos fóruns online diferentes, mas com uma abordagem mais amigável. Participe de discussões e compartilhe interesses nesse
 - [apify/crawlee](https://github.com/apify/crawlee) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and o
