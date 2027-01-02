@@ -750,6 +750,7 @@
 
 ## TypeScript 
 
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) - Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.
 - [leomontenegro6/gbatroids-dialog-previewer](https://github.com/leomontenegro6/gbatroids-dialog-previewer) - Prévisualizador de diálogos para jogos de Metroid de Gameboy Advance
 - [MALSync/MALSync](https://github.com/MALSync/MALSync) - Integrates MyAnimeList/AniList/Kitsu/Simkl into various sites, with auto episode tracking.
 - [chrismaltby/gb-studio](https://github.com/chrismaltby/gb-studio) - A quick and easy to use drag and drop retro game creator for your favourite handheld video game system
